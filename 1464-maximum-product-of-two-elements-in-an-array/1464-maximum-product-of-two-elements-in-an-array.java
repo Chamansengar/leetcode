@@ -1,18 +1,11 @@
 class Solution {
     public int maxProduct(int[] nums) {
-        int max=-1;
-        int smax=-1;
+        Arrays.sort(nums);
+        int max=nums[nums.length-1]-1;
+        int smax=nums[nums.length-2]-1;
+        int maxproduct = max*smax;
+        return maxproduct;
 
-        for (int i=0;i<nums.length;i++){
-            if(max<nums[i]){
-                smax=max;
-                max=nums[i];
-            }else if(smax<nums[i]){
-                smax =nums[i];
-            }
-        }
-        int ans = (max-1)*(smax-1);
-        return ans;
         
     }
 }
