@@ -1,4 +1,3 @@
-# Write your MySQL query statement below
 select 
     e1.employee_id,
     e1.name,
