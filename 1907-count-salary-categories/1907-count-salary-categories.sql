@@ -1,4 +1,3 @@
-# Write your MySQL query statement below
 select 'Low Salary' as category , count(case when income < 20000 then 1 END) as accounts_count
 from Accounts
 union 
