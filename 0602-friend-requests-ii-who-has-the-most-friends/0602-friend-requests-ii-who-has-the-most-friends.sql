@@ -1,4 +1,3 @@
-# Write your MySQL query statement below
 WITH R AS(
     Select requester_id id from RequestAccepted
     UNION ALL
