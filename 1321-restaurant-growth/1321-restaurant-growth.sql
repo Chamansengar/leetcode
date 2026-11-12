@@ -1,5 +1,3 @@
-
-
 select c.visited_on , (
     select sum(amount)
     from Customer 
