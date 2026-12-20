@@ -1,13 +1,18 @@
 class Solution {
 public:
     int searchInsert(vector<int>& nums, int target) {
-        int idx = 0;
-        for(int i=0 ; i<nums.size() ; i++){
-            if(target>nums[i]){
-                idx++;
+        int position = 0;
+        int i = 0;
+        while(i<nums.size()){
+            if(nums[i]<target){
+                position++;
+                i++;
+            }
+            else{
+                return position;
             }
         }
-        return idx;
-        
+        return position;
+
     }
 };
